@@ -1,0 +1,14 @@
+{
+  "voice": {
+    "provider": "elevenlabs",
+    "name": "George",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "model": "eleven_multilingual_v2",
+    "settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.15 }
+  },
+  "captions": { "font": "Arial Black", "size": 76, "margin_v": 500 },
+  "lines": [
+    { "shot": "01", "start": 0.6, "end": 6.0, "text": "{{hook, with *keywords* in asterisks}}" },
+    { "shot": "02", "start": 8.4, "end": 15.0, "text": "{{line}}", "say": "{{optional: phonetic version the voice reads}}" }
+  ]
+}

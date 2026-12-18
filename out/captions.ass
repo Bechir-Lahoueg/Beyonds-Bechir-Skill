@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,3,2,90,90,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:01.48,Cap,,0,0,0,,{\fad(60,40)}IN {\c&H3DBEFF&\3c&H0A1A30&}1386{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:01.50,0:00:02.76,Cap,,0,0,0,,{\fad(60,40)}IN THE NORMAN
+Dialogue: 0,0:00:02.78,0:00:04.34,Cap,,0,0,0,,{\fad(60,40)}TOWN OF {\c&H3DBEFF&\3c&H0A1A30&}FALAISE{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:04.36,0:00:05.32,Cap,,0,0,0,,{\fad(60,40)}A SOW WAS
+Dialogue: 0,0:00:05.34,0:00:06.22,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}ARRESTED{\c&HFFFFFF&\3c&H000000&}…
+Dialogue: 0,0:00:06.24,0:00:07.35,Cap,,0,0,0,,{\fad(60,40)}FOR {\c&H3DBEFF&\3c&H0A1A30&}MURDER{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:08.40,0:00:09.68,Cap,,0,0,0,,{\fad(60,40)}SHE HAD ATTACKED
+Dialogue: 0,0:00:09.70,0:00:10.72,Cap,,0,0,0,,{\fad(60,40)}A {\c&H3DBEFF&\3c&H0A1A30&}BABY{\c&HFFFFFF&\3c&H000000&} {\c&H3DBEFF&\3c&H0A1A30&}BOY{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:10.74,0:00:11.88,Cap,,0,0,0,,{\fad(60,40)}TEARING AT HIS
+Dialogue: 0,0:00:11.90,0:00:13.12,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}FACE{\c&HFFFFFF&\3c&H000000&} AND {\c&H3DBEFF&\3c&H0A1A30&}ARMS{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:13.14,0:00:14.41,Cap,,0,0,0,,{\fad(60,40)}THE CHILD {\c&H3DBEFF&\3c&H0A1A30&}DIED{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:15.90,0:00:16.79,Cap,,0,0,0,,{\fad(60,40)}SHE WAS HELD
+Dialogue: 0,0:00:16.81,0:00:17.63,Cap,,0,0,0,,{\fad(60,40)}IN {\c&H3DBEFF&\3c&H0A1A30&}CUSTODY{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:17.65,0:00:18.48,Cap,,0,0,0,,{\fad(60,40)}JUST LIKE A
+Dialogue: 0,0:00:18.50,0:00:19.50,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}HUMAN{\c&HFFFFFF&\3c&H000000&} {\c&H3DBEFF&\3c&H0A1A30&}SUSPECT{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:19.52,0:00:20.63,Cap,,0,0,0,,{\fad(60,40)}TO AWAIT {\c&H3DBEFF&\3c&H0A1A30&}TRIAL{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:21.90,0:00:23.04,Cap,,0,0,0,,{\fad(60,40)}A {\c&H3DBEFF&\3c&H0A1A30&}COURT{\c&HFFFFFF&\3c&H000000&} HEARD
+Dialogue: 0,0:00:23.06,0:00:23.86,Cap,,0,0,0,,{\fad(60,40)}THE CASE.
+Dialogue: 0,0:00:23.88,0:00:25.02,Cap,,0,0,0,,{\fad(60,40)}ITS {\c&H3DBEFF&\3c&H0A1A30&}SENTENCE{\c&HFFFFFF&\3c&H000000&}:
+Dialogue: 0,0:00:25.04,0:00:26.19,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}MAIM{\c&HFFFFFF&\3c&H000000&} HER HEAD
+Dialogue: 0,0:00:26.21,0:00:27.01,Cap,,0,0,0,,{\fad(60,40)}AND LEGS,
+Dialogue: 0,0:00:27.03,0:00:27.96,Cap,,0,0,0,,{\fad(60,40)}AS SHE HAD
+Dialogue: 0,0:00:27.98,0:00:29.40,Cap,,0,0,0,,{\fad(60,40)}MAIMED THE CHILD…
+Dialogue: 0,0:00:29.42,0:00:30.63,Cap,,0,0,0,,{\fad(60,40)}THEN {\c&H3DBEFF&\3c&H0A1A30&}HANG{\c&HFFFFFF&\3c&H000000&} HER.
+Dialogue: 0,0:00:30.90,0:00:32.04,Cap,,0,0,0,,{\fad(60,40)}ON EXECUTION DAY,
+Dialogue: 0,0:00:32.06,0:00:33.14,Cap,,0,0,0,,{\fad(60,40)}THEY DRESSED HER
+Dialogue: 0,0:00:33.16,0:00:33.91,Cap,,0,0,0,,{\fad(60,40)}IN A {\c&H3DBEFF&\3c&H0A1A30&}MAN'S{\c&HFFFFFF&\3c&H000000&}
+Dialogue: 0,0:00:33.93,0:00:34.52,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}CLOTHES{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:34.54,0:00:35.24,Cap,,0,0,0,,{\fad(60,40)}TO DIE AS
+Dialogue: 0,0:00:35.26,0:00:36.29,Cap,,0,0,0,,{\fad(60,40)}A {\c&H3DBEFF&\3c&H0A1A30&}PERSON{\c&HFFFFFF&\3c&H000000&} WOULD.
+Dialogue: 0,0:00:37.65,0:00:38.59,Cap,,0,0,0,,{\fad(60,40)}IN THE TOWN
+Dialogue: 0,0:00:38.61,0:00:39.17,Cap,,0,0,0,,{\fad(60,40)}SQUARE,
+Dialogue: 0,0:00:39.19,0:00:40.45,Cap,,0,0,0,,{\fad(60,40)}BEFORE A {\c&H3DBEFF&\3c&H0A1A30&}CROWD{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:40.47,0:00:41.73,Cap,,0,0,0,,{\fad(60,40)}SHE WAS {\c&H3DBEFF&\3c&H0A1A30&}HANGED{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:41.75,0:00:43.14,Cap,,0,0,0,,{\fad(60,40)}THE HANGMAN'S FEE:
+Dialogue: 0,0:00:43.16,0:00:43.97,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}TEN{\c&HFFFFFF&\3c&H000000&} {\c&H3DBEFF&\3c&H0A1A30&}SOUS{\c&HFFFFFF&\3c&H000000&},
+Dialogue: 0,0:00:43.99,0:00:45.00,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}TEN{\c&HFFFFFF&\3c&H000000&} {\c&H3DBEFF&\3c&H0A1A30&}DENIERS{\c&HFFFFFF&\3c&H000000&}…
+Dialogue: 0,0:00:45.02,0:00:45.83,Cap,,0,0,0,,{\fad(60,40)}AND A NEW
+Dialogue: 0,0:00:45.85,0:00:47.11,Cap,,0,0,0,,{\fad(60,40)}PAIR OF {\c&H3DBEFF&\3c&H0A1A30&}GLOVES{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:47.40,0:00:48.31,Cap,,0,0,0,,{\fad(60,40)}THE SCENE WAS
+Dialogue: 0,0:00:48.33,0:00:49.83,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}PAINTED{\c&HFFFFFF&\3c&H000000&} INSIDE FALAISE'S
+Dialogue: 0,0:00:49.85,0:00:51.14,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}HOLY{\c&HFFFFFF&\3c&H000000&} {\c&H3DBEFF&\3c&H0A1A30&}TRINITY{\c&HFFFFFF&\3c&H000000&} CHURCH,
+Dialogue: 0,0:00:51.16,0:00:52.28,Cap,,0,0,0,,{\fad(60,40)}WHERE IT SURVIVED
+Dialogue: 0,0:00:52.30,0:00:53.26,Cap,,0,0,0,,{\fad(60,40)}FOR {\c&H3DBEFF&\3c&H0A1A30&}CENTURIES{\c&HFFFFFF&\3c&H000000&}.
+Dialogue: 0,0:00:54.00,0:00:55.41,Cap,,0,0,0,,{\fad(60,40)}IN MEDIEVAL FRANCE…
+Dialogue: 0,0:00:55.43,0:00:56.28,Cap,,0,0,0,,{\fad(60,40)}EVEN A {\c&H3DBEFF&\3c&H0A1A30&}PIG{\c&HFFFFFF&\3c&H000000&}
+Dialogue: 0,0:00:56.30,0:00:57.41,Cap,,0,0,0,,{\fad(60,40)}COULD {\c&H3DBEFF&\3c&H0A1A30&}HANG{\c&HFFFFFF&\3c&H000000&} FOR
+Dialogue: 0,0:00:57.43,0:00:58.03,Cap,,0,0,0,,{\fad(60,40)}{\c&H3DBEFF&\3c&H0A1A30&}MURDER{\c&HFFFFFF&\3c&H000000&}.

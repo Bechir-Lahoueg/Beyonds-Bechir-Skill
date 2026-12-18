@@ -1,0 +1,14 @@
+# render outputs (rebuild with tools/render_shots.py + tools/assemble.py)
+projects/*/out/
+projects/*/vo/
+projects/*/short.html
+projects/*/*.mp4
+*.mp4
+*.wav
+# render browser profile
+.cache/
+__pycache__/
+*.pyc
+# secrets
+.env
+.claude/settings.local.json
